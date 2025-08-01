@@ -1,0 +1,60 @@
+# Google API Credentials and Tokens (SENSITIVE - DO NOT COMMIT)
+credentials.json
+token.json
+token.pickle
+
+# Virtual Environments
+venv/
+gmail_env/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and Temporary Files
+*.log
+*.tmp
+*.temp
+
+# Test Files
+test_*.py
+*_test.py
+tests/
+
+# Personal Notes and Documentation
+notes/
+docs/private/
+TODO.txt
+NOTES.txt
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Local Configuration Files
+local_config.py
+config.local.py
+settings.local.py
